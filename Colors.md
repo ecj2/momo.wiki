@@ -16,4 +16,4 @@ _Parameters_
 * b &ndash; Blue color channel
 * a &ndash; Optional alpha color channel
 
-Colors range from 0 to 255. This method is used to set various fill and outline colors of text, primitives, and more.
+Color values range from 0 to 255. This method is used to set various fill and outline colors of [text](https://github.com/ecj2/momo/wiki/Fonts-and-Text), [primitives](https://github.com/ecj2/momo/wiki/Primitives), and more.
