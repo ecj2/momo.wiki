@@ -35,6 +35,8 @@ _Parameters_
 * outline_color &ndash; Optional outline color of the arc
 * outline_width &ndash; Optional width of the outline of the arc
 
+See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
+
 ***
 
 **Momo.drawLine()**
@@ -49,6 +51,8 @@ _Parameters_
 * begin_x, begin_y, end_x, end_y &ndash; Begin and end points of the line
 * outline_color &ndash; Outline color of the line
 * outline_width &ndash; Width of the outline of the line
+
+See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
 
 ***
 
@@ -79,6 +83,8 @@ _Parameters_
 * fill_color &ndash; Fill color of the circle
 * outline_color &ndash; Optional outline color of the circle
 * outline_width &ndash; Optional width of the outline of the circle
+
+See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
 
 ***
 
@@ -115,6 +121,8 @@ _Parameters_
 * outline_color &ndash; Optional outline color of the triangle
 * outline_width &ndash; Optional width of the outline of the triangle
 
+See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
+
 ***
 
 **Momo.drawRectangle()**
@@ -145,3 +153,5 @@ _Parameters_
 * fill_color &ndash; Fill color of the rectangle
 * outline_color &ndash; Optional outline color of the rectangle
 * outline_width &ndash; Optional width of the outline of the rectangle
+
+See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
