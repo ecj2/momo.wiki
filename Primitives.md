@@ -120,7 +120,7 @@ _Parameters_
 **Momo.drawRectangle()**
 
 ````js
-drawRectangle(
+Momo.drawRectangle(
 
   begin_x,
 
