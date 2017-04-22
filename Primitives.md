@@ -29,8 +29,8 @@ Draws a filled arc with an optional outline.
 
 _Parameters_
 * center_x, center_y &ndash; Center of the arc
-* radius &ndash; Radius of the arc
-* start_angle, end_angle &ndash; Start and end angles of the arc
+* radius &ndash; Radius of the arc in radians
+* start_angle, end_angle &ndash; Start and end angles of the arc in radians
 * fill_color &ndash; Fill color of the arc
 * outline_color &ndash; Optional outline color of the arc
 * outline_width &ndash; Optional width of the outline of the arc
@@ -79,7 +79,7 @@ Draws a filled circle with an optional outline.
 
 _Parameters_
 * center_x, center_y &ndash; Center of the circle
-* radius &ndash; Radius of the circle
+* radius &ndash; Radius of the circle in radians
 * fill_color &ndash; Fill color of the circle
 * outline_color &ndash; Optional outline color of the circle
 * outline_width &ndash; Optional width of the outline of the circle
