@@ -1,3 +1,1 @@
-# Momo Reference Manual
-
-Momo is a minimal 2D game library written in JavaScript.
+Welcome to the official Momo reference manual! Please use the sidebar for navigation purposes.
