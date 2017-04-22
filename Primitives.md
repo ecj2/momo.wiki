@@ -39,9 +39,9 @@ _Parameters_
 
 **Momo.drawLine()**
 
-````js
+```js
 Momo.drawLine(begin_x, begin_y, end_x, end_y, outline_color, outline_width)
-````
+```
 
 Draws a line between two points.
 
@@ -54,7 +54,7 @@ _Parameters_
 
 **Momo.drawCircle()**
 
-````js
+```js
 Momo.drawCircle(
 
   center_x,
@@ -69,7 +69,7 @@ Momo.drawCircle(
 
   outline_width = 0
 )
-````
+```
 
 Draws a filled circle with an optional outline.
 
@@ -84,7 +84,7 @@ _Parameters_
 
 **Momo.drawTriangle()**
 
-````js
+```js
 Momo.drawTriangle(
 
   x1,
@@ -105,7 +105,7 @@ Momo.drawTriangle(
 
   outline_width = 0
 )
-````
+```
 
 Draws a filled triangle with an optional outline.
 
@@ -119,7 +119,7 @@ _Parameters_
 
 **Momo.drawRectangle()**
 
-````js
+```js
 Momo.drawRectangle(
 
   begin_x,
@@ -136,7 +136,7 @@ Momo.drawRectangle(
 
   outline_width = 0
 )
-````
+```
 
 Draws a filled rectangle with an optional outline.
 
