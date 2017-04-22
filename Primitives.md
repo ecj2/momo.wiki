@@ -40,15 +40,15 @@ _Parameters_
 **Momo.drawLine()**
 
 ````js
-Momo.drawLine(begin_x, begin_y, end_x, end_y, color, line_width)
+Momo.drawLine(begin_x, begin_y, end_x, end_y, outline_color, outline_width)
 ````
 
 Draws a line between two points.
 
 _Parameters_
 * begin_x, begin_y, end_x, end_y &ndash; Begin and end points of the line
-* color &ndash; Color of the line
-* line_width &ndash; Width of the line
+* outline_color &ndash; Outline color of the line
+* outline_width &ndash; Width of the outline of the line
 
 ***
 
@@ -85,7 +85,7 @@ _Parameters_
 **Momo.drawTriangle()**
 
 ````js
-drawTriangle(
+Momo.drawTriangle(
 
   x1,
 
@@ -112,19 +112,36 @@ Draws a filled triangle with an optional outline.
 _Parameters_
 * x1, y1, x2, y2, x3, y3 &ndash; Three points of the triangle
 * fill_color &ndash; Fill color of the triangle
-* line_width &ndash; Line width of the triangle
+* outline_color &ndash; Optional outline color of the triangle
+* outline_width &ndash; Optional width of the outline of the triangle
 
 ***
 
 **Momo.drawRectangle()**
 
 ````js
-Momo.drawRectangle(begin_x, begin_y, end_x, end_y, color, line_width)
+drawRectangle(
+
+  begin_x,
+
+  begin_y,
+
+  end_x,
+
+  end_y,
+
+  fill_color,
+
+  outline_color = undefined,
+
+  outline_width = 0
+)
 ````
 
-Draws an outlined rectangle.
+Draws a filled rectangle with an optional outline.
 
 _Parameters_
 * begin_x, begin_y, end_x, end_y &ndash; Begin and end points of the rectangle
-* color &ndash; Outline color of the rectangle
-* line_width &ndash; Line width of the rectangle
+* fill_color &ndash; Fill color of the rectangle
+* outline_color &ndash; Optional outline color of the rectangle
+* outline_width &ndash; Optional width of the outline of the rectangle
