@@ -43,6 +43,7 @@ Momo.getCanvasWidth()
 Gets the width of the canvas.
 
 _Return Value_
+
 Returns the width of the canvas in pixels.
 
 ***
@@ -56,4 +57,5 @@ Momo.getCanvasHeight()
 Gets the height of the canvas.
 
 _Return Value_
+
 Returns the height of the canvas in pixels.
