@@ -14,7 +14,7 @@ _Parameters_
 * key_code &ndash; Key code for the key in question
 
 _Return Value_
-True if the key was pressed or false otherwise
+* True if the key was pressed or false otherwise
 
 This method only fires once per key press; use a local Boolean to check for continuous holding of a given key if necessary.
 
@@ -32,7 +32,7 @@ _Parameters_
 * key_code &ndash; Key code for the key in question
 
 _Return Value_
-True if the key was released or false otherwise
+* True if the key was released or false otherwise
 
 This method only fires once per key release; use a local Boolean to check for continuous releasing of a given key if necessary.
 
