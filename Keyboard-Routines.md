@@ -2,6 +2,42 @@ Momo offers a few methods for interfacing with keyboard routines.
 
 ***
 
+**Momo.isKeyUp()**
+
+```js
+Momo.isKeyUp(key_code)
+```
+
+Returns a Boolean for whether or not the given key is not being held down.
+
+_Parameters_
+* key_code &ndash; Key code for the key in question
+
+_Return Value_
+* Returns true if the key is not being held down or false otherwise
+
+For one-time key releases, Momo.isKeyReleased() should be used instead.
+
+***
+
+**Momo.isKeyDown()**
+
+```js
+Momo.isKeyDown(key_code)
+```
+
+Returns a Boolean for whether or not the given key is being held down.
+
+_Parameters_
+* key_code &ndash; Key code for the key in question
+
+_Return Value_
+* Returns true if the key is being held down or false otherwise
+
+For one-time key presses, Momo.isKeyPressed() should be used instead.
+
+***
+
 **Momo.isKeyPressed()**
 
 ```js
@@ -14,9 +50,9 @@ _Parameters_
 * key_code &ndash; Key code for the key in question
 
 _Return Value_
-* True if the key was pressed or false otherwise
+* Returns true if the key was pressed or false otherwise
 
-This method only fires once per key press; use a local Boolean to check for continuous holding of a given key if necessary.
+This method only fires once per key press. For a continuous firing of key events, use Momo.isKeyDown() instead.
 
 ***
 
@@ -32,9 +68,9 @@ _Parameters_
 * key_code &ndash; Key code for the key in question
 
 _Return Value_
-* True if the key was released or false otherwise
+* Returns true if the key was released or false otherwise
 
-This method only fires once per key release; use a local Boolean to check for continuous releasing of a given key if necessary.
+This method only fires once per key release. For a continuous firing of key events, use Momo.isKeyUp() instead.
 
 ***
 
