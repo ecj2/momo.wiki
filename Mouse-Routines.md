@@ -52,6 +52,42 @@ Shows the mouse cursor on the canvas.
 
 ***
 
+**Momo.isMouseButtonUp()**
+
+```js
+Momo.isMouseButtonUp(button)
+```
+
+Returns a Boolean for whether or not the given button is up (not being held down).
+
+_Parameters_
+* button &ndash; The mouse button in question
+
+_Return Value_
+* Returns true if the button is not being held down or false otherwise
+
+This methods fires continuously. For one-time button releases, `Momo.isMouseButtonReleased()` should be used instead.
+
+***
+
+**Momo.isMouseButtonDown()**
+
+```js
+Momo.isMouseButtonDown(button)
+```
+
+Returns a Boolean for whether or not the given button is being held down.
+
+_Parameters_
+* button &ndash; The mouse button in question
+
+_Return Value_
+* Returns true if the button is being held down or false otherwise
+
+This methods fires continuously. For one-time button presses, `Momo.isMouseButtonPressed()` should be used instead.
+
+***
+
 **Momo.isMouseButtonPressed()**
 
 ```js
@@ -66,7 +102,7 @@ _Parameters_
 _Return Value_
 * True if the button was pressed or false otherwise
 
-Possible choices for the mouse button are `Momo.MOUSE_BUTTON_LEFT`, `Momo.MOUSE_BUTTON_RIGHT`, and `Momo.MOUSE_BUTTON_MIDDLE`. This method fires only once per mouse button press; use a local Boolean to check for continuous holding of a given mouse button if necessary.
+This methods fires once per mouse button press. For continuous firing, use `Momo.isMouseButtonDown()` instead.
 
 ***
 
@@ -84,4 +120,16 @@ _Parameters_
 _Return Value_
 * True if the button was released or false otherwise
 
-Possible choices for the mouse button are `Momo.MOUSE_BUTTON_LEFT`, `Momo.MOUSE_BUTTON_RIGHT`, and `Momo.MOUSE_BUTTON_MIDDLE`. This method fires only once per mouse button release; use a local Boolean to check for continuous releasing of a given mouse button if necessary.
+This methods fires once per mouse release press. For continuous firing, use `Momo.isMouseButtonUp()` instead.
+
+***
+
+**Momo.MOUSE_BUTTON_***
+
+These members correspond with mouse buttons and are intended to be passed to the above methods.
+
+```js
+Momo.MOUSE_BUTTON_LEFT
+Momo.MOUSE_BUTTON_RIGHT
+Momo.MOUSE_BUTTON_MIDDLE
+```
