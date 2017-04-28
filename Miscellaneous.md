@@ -13,7 +13,7 @@ Initializes Momo.
 _Return Value_
 * Returns true if initialized successfully, or false otherwise
 
-This method should be called before any other.
+This method should be called before any other (with the exceptions being `Momo.makeColor()` and `Momo.loadFunction()`).
 
 ***
 
