@@ -56,6 +56,22 @@ See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
 
 ***
 
+**Momo.drawPixel()**
+
+```js
+Momo.drawPixel(x, y, color)
+```
+
+Draws a single pixel.
+
+_Parameters_
+* x, y &ndash; Destination of the pixel
+* color &ndash; Color of the pixel
+
+See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
+
+***
+
 **Momo.drawCircle()**
 
 ```js
