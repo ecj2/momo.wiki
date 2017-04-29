@@ -39,6 +39,23 @@ See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
 
 ***
 
+**Momo.drawPolygon()**
+
+```js
+Momo.drawPolygon(points, fill_color, outline_color = undefined, outline_width = 0, join = false)
+```
+
+Draws a polygon.
+
+_Parameters_
+* points &ndash; Array of X and Y points of where to draw the polygon
+* fill_color &ndash; Fill color of the polygon
+* outline_color &ndash; Optional outline color of the polygon
+* outline_width &ndash; Optional width of the outline of the polygon
+* join &ndash; Optional Boolean for whether or not the outline should join with the first point
+
+***
+
 **Momo.drawLine()**
 
 ```js
