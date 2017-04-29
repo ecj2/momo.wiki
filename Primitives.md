@@ -42,7 +42,18 @@ See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
 **Momo.drawPolygon()**
 
 ```js
-Momo.drawPolygon(points, fill_color, outline_color = undefined, outline_width = 0, join = false)
+Momo.drawPolygon(
+
+  points,
+
+  fill_color,
+
+  outline_color = undefined,
+
+  outline_width = 0,
+
+  join = false
+)
 ```
 
 Draws a polygon.
