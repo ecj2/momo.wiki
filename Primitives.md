@@ -212,6 +212,41 @@ See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
 
 ***
 
+**Momo.drawEllipse()**
+
+```js
+Momo.drawEllipse(center_x, center_y, radius_x, radius_y, color, thickness)
+```
+
+Draws an outlined ellipse.
+
+_Parameters_
+* center_x, center_y &ndash; Center of the ellipse
+* radius_x, radius_y &ndash; Radii of the ellipse in radians
+* color &ndash; Outline color of the ellipse
+* thickness &ndash; Thickness of the outline of the ellipse
+
+See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
+
+***
+
+**Momo.drawFilledEllipse()**
+
+```js
+Momo.drawFilledEllipse(center_x, center_y, radius_x, radius_y, color)
+```
+
+Draws a filled ellipse.
+
+_Parameters_
+* center_x, center_y &ndash; Center of the ellipse
+* radius_x, radius_y &ndash; Radii of the ellipse in radians
+* color &ndash; Fill color of the ellipse
+
+See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
+
+***
+
 **Momo.drawTriangle()**
 
 ```js
