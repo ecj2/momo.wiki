@@ -52,6 +52,19 @@ Shows the mouse cursor on the canvas.
 
 ***
 
+**Momo.isMouseCursorHidden()**
+
+```js
+Momo.isMouseCursorHidden()
+```
+
+Check if the mouse cursor is hidden.
+
+_Return Value_
+* Returns true if the mouse cursor is hidden or false otherwise
+
+***
+
 **Momo.isMouseButtonUp()**
 
 ```js
