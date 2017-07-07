@@ -13,7 +13,7 @@ Initializes Momo.
 _Return Value_
 * Returns true if initialized successfully, or false otherwise
 
-This method should be called before any other (with the exceptions being `Momo.makeColor()` and `Momo.loadFunction()`).
+This method should be called before any other (with the exceptions being `Momo.makeColor()` and `Momo.setEntryPoint()`).
 
 ***
 
@@ -86,15 +86,15 @@ The procedure should be a function. This method should be called within the proc
 
 ***
 
-**Momo.loadFunction()**
+**Momo.setEntryPoint()**
 
 ```js
-Momo.loadFunction(function_name)
+Momo.setEntryPoint(function_name)
 ```
 
-Calls a function when the window loads.
+Calls the specified function when the window loads.
 
 _Parameters_
 * function_name &ndash; Name of the function to call
 
-This is used to call the main function of your game.
+This should be used to call the function where Momo is initialized.
