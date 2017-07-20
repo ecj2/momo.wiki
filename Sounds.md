@@ -70,3 +70,35 @@ Resumes playing a paused sound from its paused position.
 
 _Parameters_
 * sound &ndash; Sound which will be resumed
+
+***
+
+**Momo.isSoundPaused()**
+
+```js
+Momo.isSoundPaused(sound)
+```
+
+Returns a Boolean for whether or not the given sound is paused.
+
+_Parameters_
+* sound &ndash; The sound object in question
+
+_Return Value_
+* Returns true if the sound is paused or false otherwise
+
+***
+
+**Momo.isSoundPlaying()**
+
+```js
+Momo.isSoundPlaying(sound)
+```
+
+Returns a Boolean for whether or not the given sound is being played.
+
+_Parameters_
+* sound &ndash; The sound object in question
+
+_Return Value_
+* Returns true if the sound is playing or false otherwise
