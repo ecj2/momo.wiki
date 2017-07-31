@@ -74,62 +74,62 @@ This method only fires once per key release. For a continuous firing of key even
 
 ***
 
-**Momo.KEY_***
+**Key Codes***
 
-These members correspond with key codes and are intended to be passed to `Momo.isKeyPressed()` and `Momo.isKeyReleased()`.
+Key codes are strings which represent individual keys on the keyboard; they are to be used in conjunction with the various keyboard methods.
 
 ```js
-Momo.KEY_A ... Momo.KEY_Z
-Momo.KEY_0 ... Momo.KEY_9
-Momo.KEY_F1 ... Momo.KEY_F12
-Momo.KEY_PAD_0 ... Momo.KEY_PAD_9
+"a" ... "z"
+"0" ... "9"
+"f1" ... "f12"
+"pad_0" ... "pad_9"
 
-Momo.KEY_BACKSPACE
-Momo.KEY_TAB
-Momo.KEY_ENTER
-Momo.KEY_SHIFT
-Momo.KEY_CTRL
-Momo.KEY_ALT
-Momo.KEY_PAUSEBREAK
-Momo.KEY_CAPSLOCK
-Momo.KEY_ESCAPE
-Momo.KEY_SPACE
-Momo.KEY_PAGEUP
-Momo.KEY_PAGEDOWN
-Momo.KEY_END
-Momo.KEY_HOME
-Momo.KEY_LEFT
-Momo.KEY_UP
-Momo.KEY_RIGHT
-Momo.KEY_DOWN
-Momo.KEY_INSERT
-Momo.KEY_DELETE
-Momo.KEY_LMETA
-Momo.KEY_RMETA
-Momo.KEY_SELECT
-Momo.KEY_MULTIPLY
-Momo.KEY_ADD
-Momo.KEY_SUBTRACT
-Momo.KEY_DIVIDE
-Momo.KEY_NUMLOCK
-Momo.KEY_SCROLLLOCK
-Momo.KEY_SEMICOLON
-Momo.KEY_EQUALS
-Momo.KEY_COMMA
-Momo.KEY_DASH
-Momo.KEY_PERIOD
-Momo.KEY_FORWARDSLASH
-Momo.KEY_TILDE
-Momo.KEY_OPENBRACE
-Momo.KEY_BACKSLASH
-Momo.KEY_CLOSEBRACE
-Momo.KEY_QUOTE
+"backspace"
+"tab"
+"enter"
+"shift"
+"ctrl"
+"alt"
+"pausebreak"
+"capslock"
+"escape"
+"space"
+"pageup"
+"pagedown"
+"end"
+"home"
+"left"
+"up"
+"right"
+"down"
+"insert"
+"delete"
+"lmeta"
+"rmeta"
+"select"
+"multiply"
+"add"
+"subtract"
+"divide"
+"numlock"
+"scrolllock"
+"semicolon"
+"equals"
+"comma"
+"dash"
+"period"
+"forwardslash"
+"tilde"
+"openbrace"
+"backslash"
+"closebrace"
+"quote"
 ```
 
 The meta key refers to the key with the Windows icon on Windows and the command key on Mac. To check for special characters that require shift to be pressed, such as "@", first check if the shift key is pressed, then check for the next desired key (see the example below).
 
 ```js
-if (Momo.isKeyPressed(Momo.KEY_SHIFT) && Momo.isKeyPressed(Momo.KEY_2)) {
+if (Momo.isKeyPressed("shift") && Momo.isKeyPressed("2")) {
 
   // The keys "shift" and "2" are pressed, which makes the "@" key.
 }
