@@ -74,7 +74,7 @@ This method only fires once per key release. For a continuous firing of key even
 
 ***
 
-**Key Codes***
+**Key Codes**
 
 Key codes are strings which represent individual keys on the keyboard; they are to be used in conjunction with the various keyboard methods.
 
