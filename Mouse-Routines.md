@@ -137,12 +137,21 @@ This methods fires once per mouse release press. For continuous firing, use `Mom
 
 ***
 
-**Momo.MOUSE_BUTTON_***
+**Mouse Buttons**
 
-These members correspond with mouse buttons and are intended to be passed to the above methods.
+Strings representing the three mouse buttons (left, middle, and right) are to be used in conjunction with various mouse methods.
 
 ```js
-Momo.MOUSE_BUTTON_LEFT
-Momo.MOUSE_BUTTON_RIGHT
-Momo.MOUSE_BUTTON_MIDDLE
+"left"
+"right"
+"middle"
+```
+
+For example, to check if the left mouse button has been released, the following would be used:
+
+```js
+if (Momo.isMouseButtonReleased("left")) {
+
+  // The left mouse button has been released.
+}
 ```
