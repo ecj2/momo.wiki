@@ -57,6 +57,6 @@ _Parameters_
 * outline_color – Optional outline color of the text
 * outline_width – Optional width of the outline of the text
 
-Text alignment is set by passing `Momo.TEXT_ALIGN_LEFT`, `Momo.TEXT_ALIGN_RIGHT`, or `Momo.TEXT_ALIGN_CENTER` to the `alignment` parameter.
+Text alignment is set by passing `"left"`, `"right"`, or `"center"` to the `alignment` parameter.
 
 See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
