@@ -17,6 +17,26 @@ _Parameters_
 
 ***
 
+**Momo.getCanvas()**
+
+```js
+Momo.getCanvas()
+```
+
+Gets the canvas that was created by `Momo.setCanvas()`. This is equivalent to `document.getElementById(canvas_id)`.
+
+***
+
+**Momo.getCanvasContext()**
+
+```js
+Momo.getCanvasContext()
+```
+
+Gets the 2D context of the canvas. This is equivalent to `document.getElementById(canvas_id).getContext("2d")`.
+
+***
+
 **Momo.clearCanvas()**
 
 ```js
