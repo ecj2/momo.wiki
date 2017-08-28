@@ -1,0 +1,104 @@
+Momo can load and play audio files as samples.
+
+***
+
+**Momo.loadSample()**
+
+```js
+Momo.loadSample(file_name)
+```
+
+Loads a sample from a file.
+
+_Parameters_
+* file_name &ndash; Name of the sample file to be loaded
+
+_Return Value_
+* Returns a loaded sample object if successful, or false otherwise
+
+If the Web browser can not play the audio format, this method will return false. MP3 is the recommended format.
+
+***
+
+**Momo.playSample()**
+
+```js
+Momo.playSample(sample, volume, speed, loop)
+```
+
+Plays a sample at a given volume, speed, and play mode.
+
+_Parameters_
+* sample &ndash; Sample which will be played
+* volume &ndash; Number representing volume which ranges from 0.0 to 1.0
+* speed &ndash; Number representing speed of playback which ranges from -1.0 to 2.0
+* loop &ndash; Boolean which represents whether the sample should loop after finishing being played
+
+A speed of -1.0 is backwards at normal speed; 1.0 is forwards at normal speed; and 2.0 is twice normal speed forwards. A volume of 0.0 is completely mute, and a volume of 1.0 is at 100%.
+
+***
+
+**Momo.stopSample()**
+
+```js
+Momo.stopSample(sample)
+```
+
+Stops a sample while it is playing and resets its position to 0.
+
+_Parameters_
+* sample &ndash; Sample which will be stopped
+
+***
+
+**Momo.pauseSample()**
+
+Pauses a playing sample at its current position.
+
+_Parameters_
+* sample &ndash; Sample which will be paused
+
+***
+
+**Momo.resumeSample()**
+
+```js
+Momo.resumeSample(sample)
+```
+
+Resumes playing a paused sample from its paused position.
+
+_Parameters_
+* sample &ndash; Sample which will be resumed
+
+***
+
+**Momo.isSamplePaused()**
+
+```js
+Momo.isSamplePaused(sample)
+```
+
+Returns a Boolean for whether or not the given sample is paused.
+
+_Parameters_
+* sample &ndash; The sample object in question
+
+_Return Value_
+* Returns true if the sample is paused or false otherwise
+
+***
+
+**Momo.isSamplePlaying()**
+
+```js
+Momo.isSamplePlaying(sample)
+```
+
+Returns a Boolean for whether or not the given sample is being played.
+
+_Parameters_
+* sample &ndash; The sample object in question
+
+_Return Value_
+* Returns true if the sample is playing or false otherwise

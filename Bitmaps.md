@@ -1,0 +1,149 @@
+Momo features the ability to load bitmaps and draw said bitmaps in various fashions.
+
+***
+
+**Momo.loadBitmap()**
+
+```js
+Momo.loadBitmap(file_name)
+```
+
+Loads a bitmap from a file.
+
+_Parameters_
+* file_name &ndash; Name of the bitmap to be loaded
+
+_Return Value_
+* Returns a loaded bitmap
+
+***
+
+**Momo.getBitmapWidth()**
+
+```js
+Momo.getBitmapWidth(bitmap)
+```
+
+Returns the width of a given bitmap.
+
+_Parameters_
+* bitmap &ndash; Bitmap whose width will be returned
+
+_Return Value_
+* Returns a bitmap's width in pixels
+
+***
+
+**Momo.getBitmapHeight()**
+
+```js
+Momo.getBitmapHeight(bitmap)
+```
+
+Returns the height of a given bitmap.
+
+_Parameters_
+* bitmap &ndash; Bitmap whose height will be returned
+
+_Return Value_
+* Returns a bitmap's height in pixels
+
+***
+
+**Momo.drawBitmap()**
+
+```js
+Momo.drawBitmap(bitmap, x, y)
+```
+
+Draws a bitmap at the given coordinates using the specified bitmap.
+
+_Parameters_
+* bitmap &ndash; Bitmap to be used for drawing
+* x, y &ndash; Coordinates of where the bitmap will be drawn
+
+***
+
+**Momo.drawScaledBitmap()**
+
+```js
+Momo.drawScaledBitmap(
+
+  bitmap,
+
+  x,
+
+  y,
+
+  scale_width,
+
+  scale_height
+)
+```
+
+Draws a scaled bitmap at the given coordinates using the specified bitmap.
+
+_Parameters_
+* bitmap &ndash; Bitmap to be used for drawing
+* x, y &ndash; Coordinates of where the bitmap will be drawn
+* scale_width, scale_height &ndash; Number of times the bitmap will be scaled horizontally or vertically
+
+***
+
+**Momo.drawClippedBitmap()**
+
+```js
+Momo.drawClippedBitmap(
+
+  bitmap,
+
+  start_x,
+
+  start_y,
+
+  width,
+
+  height,
+
+  x,
+
+  y
+)
+```
+
+Draws a clipped region of a bitmap at the given coordinates using the specified bitmap.
+
+_Parameters_
+* bitmap &ndash; Bitmap to be used for drawing
+* start_x, start_y &ndash; Starting position of the bitmap to be drawn from
+* width, height &ndash; Width and height of how much of the bitmap should be drawn relative to the starting positions
+* x, y &ndash; Coordinates of where the bitmap will be drawn
+
+***
+
+**Momo.drawRotatedBitmap()**
+
+```js
+Momo.drawRotatedBitmap(
+
+  bitmap,
+
+  center_x,
+
+  center_y,
+
+  draw_x,
+
+  draw_y,
+
+  angle
+)
+```
+
+Draws a bitmap rotated at the given coordinates using the specified bitmap.
+
+_Parameters_
+* bitmap &ndash; Bitmap to be used for drawing
+* center_x, center_y &ndash; Origin from which the bitmap will be rotated
+* draw_x, draw_y &ndash; Coordinates of where the bitmap will be drawn
+* angle &ndash; Angle of rotation in radians
