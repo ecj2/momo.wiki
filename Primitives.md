@@ -252,17 +252,17 @@ See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
 ```js
 Momo.drawTriangle(
 
-  x1,
+  x_1,
 
-  y1,
+  y_1,
 
-  x2,
+  x_2,
 
-  y2,
+  y_2,
 
-  x3,
+  x_3,
 
-  y3,
+  y_3,
 
   color,
 
@@ -273,7 +273,7 @@ Momo.drawTriangle(
 Draws an outlined triangle.
 
 _Parameters_
-* x1, y1, x2, y2, x3, y3 &ndash; Three points of the triangle
+* x_1, y_1, x_2, y_2, x_3, y_3 &ndash; Three points of the triangle
 * color &ndash; Outline color of the triangle
 * thickness &ndash; Thickness of the outline of the triangle
 
@@ -286,17 +286,17 @@ See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
 ```js
 Momo.drawTriangle(
 
-  x1,
+  x_1,
 
-  y1,
+  y_1,
 
-  x2,
+  x_2,
 
-  y2,
+  y_2,
 
-  x3,
+  x_3,
 
-  y3,
+  y_3,
 
   color
 )
@@ -305,7 +305,7 @@ Momo.drawTriangle(
 Draws a filled triangle.
 
 _Parameters_
-* x1, y1, x2, y2, x3, y3 &ndash; Three points of the triangle
+* x_1, y_1, x_2, y_2, x_3, y_3 &ndash; Three points of the triangle
 * color &ndash; Fill color of the triangle
 
 See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
