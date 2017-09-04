@@ -67,6 +67,28 @@ See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
 
 ***
 
+**Momo.drawPolyline()**
+
+```js
+Momo.drawPolyline(
+
+  points,
+
+  color,
+
+  thickness
+)
+```
+
+Draws a polyline.
+
+_Parameters_
+* points &ndash; Array of X and Y points of where to draw the polyline
+* color &ndash; Outline color of the polyline
+* thickness &ndash; Thickness of the outline of the polyline
+
+***
+
 **Momo.drawPolygon()**
 
 ```js
@@ -76,9 +98,7 @@ Momo.drawPolygon(
 
   color,
 
-  thickness,
-
-  join
+  thickness
 )
 ```
 
@@ -88,7 +108,6 @@ _Parameters_
 * points &ndash; Array of X and Y points of where to draw the polygon
 * color &ndash; Outline color of the polygon
 * thickness &ndash; Thickness of the outline of the polygon
-* join &ndash; Boolean for whether or not the outline should join with the first point
 
 ***
 
