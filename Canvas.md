@@ -5,13 +5,13 @@ These methods are used to interface with the canvas, which is where everything i
 **Momo.setCanvas()**
 
 ```js
-Momo.setCanvas(canvas_id, canvas_width, canvas_height)
+Momo.setCanvas(canvas_identifier, canvas_width, canvas_height)
 ```
 
 Sets the canvas to be used for drawing.
 
 _Parameters_
-* canvas_id &ndash; ID of the canvas element
+* canvas_identifier &ndash; ID of the canvas element
 * canvas_width &ndash; Desired width of the canvas
 * canvas_height &ndash; Desired height of the canvas
 
