@@ -95,6 +95,32 @@ _Parameters_
 
 ***
 
+**Momo.drawTintedBitmap()**
+
+```js
+Momo.drawTintedBitmap(
+
+  bitmap,
+
+  tint,
+
+  x,
+
+  y
+)
+```
+
+Draws a tinted bitmap at the given coordinates using the specified tint.
+
+_Parameters_
+* bitmap &ndash; Bitmap to be used for drawing
+* tint &ndash; Color to use for the tint
+* x, y &ndash; Coordinates of where the bitmap will be drawn
+
+See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
+
+***
+
 **Momo.drawClippedBitmap()**
 
 ```js
