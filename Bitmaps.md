@@ -178,3 +178,32 @@ _Parameters_
 * center_x, center_y &ndash; Origin from which the bitmap will be rotated
 * draw_x, draw_y &ndash; Coordinates of where the bitmap will be drawn
 * angle &ndash; Angle of rotation in radians
+
+***
+
+**Momo.createClippedBitmap()**
+
+```js
+Momo.createClippedBitmap(
+
+  bitmap,
+
+  start_x,
+
+  start_y,
+
+  width,
+
+  height
+)
+```
+
+Creates a new bitmap from the clipped regions of another bitmap.
+
+_Parameters_
+* bitmap &ndash; Source bitmap to be clipped from
+* start_x, start_y &ndash; Starting positions from which to clip the bitmap
+* width, height &ndash; Distance from starting positions from which to end the clipped area
+
+_Return Value_
+* Returns a new bitmap containing the clipped regions of the source bitmap
