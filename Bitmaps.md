@@ -181,6 +181,28 @@ _Parameters_
 
 ***
 
+**Momo.createTintedBitmap()**
+
+```js
+Momo.createTintedBitmap(
+
+  bitmap,
+
+  tint
+)
+```
+
+Draws a bitmap rotated at the given coordinates using the specified bitmap.
+
+_Parameters_
+* bitmap &ndash; Bitmap to be used for drawing
+* tint &ndash; Color to use for the tint
+
+_Return Value_
+* Returns a tinted version of the source bitmap as a new bitmap
+
+***
+
 **Momo.createClippedBitmap()**
 
 ```js
