@@ -192,7 +192,7 @@ Momo.createTintedBitmap(
 )
 ```
 
-Draws a bitmap rotated at the given coordinates using the specified bitmap.
+Creates a new bitmap with a tint applied to the source bitmap.
 
 _Parameters_
 * bitmap &ndash; Bitmap to be used for drawing
