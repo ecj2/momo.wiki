@@ -39,6 +39,20 @@ A speed of -1.0 is backwards at normal speed; 1.0 is forwards at normal speed; a
 
 ***
 
+**Momo.adjustSample()**
+
+```js
+Momo.adjustSample(identifier, volume, speed, loop)
+```
+
+Adjusts the parameters of a sample while it is playing.
+
+_Parameters_
+
+The same as `Momo.playSample()`.
+
+***
+
 **Momo.stopSample()**
 
 ```js
