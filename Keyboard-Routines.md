@@ -128,7 +128,7 @@ Key codes are strings which represent individual keys on the keyboard; they are 
 "quote"
 ```
 
-The "any" key literally checks to see if any key matches an event. Among other uses, this can be useful for creating games that display "press any key to continue". Keep in mind that using "any" in conjunction with `Momo.isKeyUp()` will always return true, as there is always at least one key that is up.
+The "any" key literally checks to see if any key matches an event. Among other uses, this can be useful for creating games that display "press any key to continue". Keep in mind that using "any" in conjunction with `Momo.isKeyUp()` will return true unless all keys are pressed down.
 
 The meta key refers to the key with the Windows icon on Windows and the command key on Mac. To check for special characters that require shift to be pressed, such as "@", first check if the shift key is pressed, then check for the next desired key (see the example below).
 
