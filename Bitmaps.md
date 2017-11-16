@@ -203,6 +203,28 @@ _Return Value_
 
 ***
 
+**Momo.createBitmap()**
+
+```js
+Momo.createBitmap(
+
+  width,
+
+  height
+)
+```
+
+Creates an empty bitmap with the specified dimensions. This is useful for creating buffers and off-screen canvases.
+
+_Parameters_
+* width &ndash; Desired width of the new bitmap
+* height &ndash; Desired height of the new bitmap
+
+_Return Value_
+* Returns an empty bitmap matching the specified dimensions
+
+***
+
 **Momo.createClippedBitmap()**
 
 ```js
