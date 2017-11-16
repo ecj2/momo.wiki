@@ -155,3 +155,5 @@ if (Momo.isMouseButtonReleased("left")) {
   // The left mouse button has been released.
 }
 ```
+
+Additionally, "any" can be used with any of the button-checking methods. This literally checks whether or not any button matches a given event. Keep in mind that using "any" in conjunction with `Momo.isMouseButtonUp()` will always return true, as there is always at least one button that is up.
