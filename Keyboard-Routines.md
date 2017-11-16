@@ -79,6 +79,8 @@ This method only fires once per key release. For a continuous firing of key even
 Key codes are strings which represent individual keys on the keyboard; they are to be used in conjunction with the various keyboard methods.
 
 ```js
+"any"
+
 "a" ... "z"
 "0" ... "9"
 "f1" ... "f12"
@@ -125,6 +127,8 @@ Key codes are strings which represent individual keys on the keyboard; they are 
 "closebrace"
 "quote"
 ```
+
+The "any" key literally checks to see if any key matches an event. Among other uses, this can be useful for creating games that display "press any key to continue".
 
 The meta key refers to the key with the Windows icon on Windows and the command key on Mac. To check for special characters that require shift to be pressed, such as "@", first check if the shift key is pressed, then check for the next desired key (see the example below).
 
