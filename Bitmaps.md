@@ -181,28 +181,6 @@ _Parameters_
 
 ***
 
-**Momo.createTintedBitmap()**
-
-```js
-Momo.createTintedBitmap(
-
-  bitmap,
-
-  tint
-)
-```
-
-Creates a new bitmap with a tint applied to the source bitmap.
-
-_Parameters_
-* bitmap &ndash; Bitmap to be used for drawing
-* tint &ndash; Color to use for the tint
-
-_Return Value_
-* Returns a tinted version of the source bitmap as a new bitmap
-
-***
-
 **Momo.createBitmap()**
 
 ```js
@@ -222,6 +200,28 @@ _Parameters_
 
 _Return Value_
 * Returns an empty bitmap matching the specified dimensions
+
+***
+
+**Momo.createTintedBitmap()**
+
+```js
+Momo.createTintedBitmap(
+
+  bitmap,
+
+  tint
+)
+```
+
+Creates a new bitmap with a tint applied to the source bitmap.
+
+_Parameters_
+* bitmap &ndash; Bitmap to be used for drawing
+* tint &ndash; Color to use for the tint
+
+_Return Value_
+* Returns a tinted version of the source bitmap as a new bitmap
 
 ***
 
