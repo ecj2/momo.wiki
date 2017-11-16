@@ -156,4 +156,4 @@ if (Momo.isMouseButtonReleased("left")) {
 }
 ```
 
-Additionally, "any" can be used with any of the button-checking methods. This literally checks whether or not any button matches a given event. Keep in mind that using "any" in conjunction with `Momo.isMouseButtonUp()` will always return true, as there is always at least one button that is up.
+Additionally, "any" can be used with any of the button-checking methods. This literally checks whether or not any button matches a given event. Keep in mind that using "any" in conjunction with `Momo.isMouseButtonUp()` will return true unless all mouse buttons (left, right, and middle) are pressed down.
