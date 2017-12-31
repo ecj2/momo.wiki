@@ -36,7 +36,7 @@ _Return Value_
 Momo.setFrameRate(frame_rate)
 ```
 
-Sets the frame rate of the game loop.
+Sets the frame-rate of the game loop. This can be called subsequent times to change the frame-rate on the fly.
 
 _Parameters_
 * frame_rate &ndash; Number of times to loop per second
@@ -49,10 +49,10 @@ _Parameters_
 Momo.getFrameRate()
 ```
 
-Gets the frame rate of the game loop.
+Gets the frame-rate of the game loop.
 
 _Return Value_
-* Returns the frame rate of the game loop
+* Returns the frame-rate of the game loop
 
 ***
 
