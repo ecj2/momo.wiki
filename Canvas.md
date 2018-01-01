@@ -60,6 +60,46 @@ See also: [Momo.makeColor()](https://github.com/ecj2/momo/wiki/Colors).
 
 ***
 
+**Momo.resizeCanvas()**
+
+```js
+Momo.resizeCanvas(width, height)
+```
+
+Resizes the width and height of the main canvas. This is equivalent to calling `Momo.setCanvasWidth(width)` and `Momo.setCanvasHeight(height)`.
+
+_Parameters_
+* width &ndash; desired width of the canvas
+* height &ndash; desired height of the canvas
+
+***
+
+**Momo.setCanvasWidth()**
+
+```js
+Momo.setCanvasWidth(width)
+```
+
+Sets the width of the main canvas. This is useful for resizing the canvas' width after calling `Momo.setCanvas()`.
+
+_Parameters_
+* width &ndash; desired width of the canvas
+
+***
+
+**Momo.setCanvasHeight()**
+
+```js
+Momo.setCanvasHeight(height)
+```
+
+Sets the height of the main canvas. This is useful for resizing the canvas' width after calling `Momo.setCanvas()`.
+
+_Parameters_
+* height &ndash; desired height of the canvas
+
+***
+
 **Momo.getCanvasWidth()**
 
 ```js
