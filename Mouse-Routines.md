@@ -58,7 +58,7 @@ Shows the mouse cursor on the canvas.
 Momo.isMouseCursorHidden()
 ```
 
-Check if the mouse cursor is hidden.
+Checks if the mouse cursor is hidden.
 
 _Return Value_
 * Returns true if the mouse cursor is hidden or false otherwise
@@ -134,6 +134,55 @@ _Return Value_
 * True if the button was released or false otherwise
 
 This methods fires once per mouse release press. For continuous firing, use `Momo.isMouseButtonUp()` instead.
+
+***
+
+**Momo.lockMouse()**
+
+```js
+Momo.lockMouse()
+```
+
+Locks the mouse to the canvas.
+
+_Return Value_
+* No return value
+
+_Example_
+```js
+
+// Lock the mouse to the canvas upon clicking on the canvas.
+Momo.getCanvas().onclick = () => {
+
+  Momo.lockMouse();
+};
+```
+
+***
+
+**Momo.unlockMouse()**
+
+```js
+Momo.unlockMouse()
+```
+
+Unlocks the mouse from the canvas.
+
+_Return Value_
+* No return value
+
+***
+
+**Momo.isMouseLocked()**
+
+```js
+Momo.isMouseLocked()
+```
+
+Checks if the mouse is locked to the canvas.
+
+_Return Value_
+* Returns true if the mouse is locked or false otherwise
 
 ***
 
