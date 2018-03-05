@@ -5,18 +5,19 @@ Momo sports functionality for loading fonts and drawing text.
 **Momo.loadFont()**
 
 ```js
-Momo.loadFont(file_name)
+Momo.loadFont(file_name, style)
 ```
 
 Loads a font from a file.
 
 _Parameters_
 * file_name &ndash; Name of the font file to be loaded
+* style &ndash; Optional string specifying style of the font
 
 _Return Value_
 * Returns a loaded font
 
-It is best to use TTF/OTF or WOFF file formats, as those are the best supported formats among modern Web browsers.
+Styles include `"normal"` (default), `"bold"`, `"italic"`, and `"oblique"`. The latter three can be combined; for example, "bold italic" results in text that is both bold and italic. It is best to use TTF/OTF or WOFF file formats, as those are the best supported formats among modern Web browsers.
 
 ***
 
