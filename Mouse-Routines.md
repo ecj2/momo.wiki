@@ -65,6 +65,19 @@ _Return Value_
 
 ***
 
+**Momo.isMouseFocused()**
+
+```js
+Momo.isMouseFocused()
+```
+
+Returns a Boolean for whether or not the mouse is within (hovering over) the main canvas' boundaries.
+
+_Return Value_
+* Returns true if the mouse is within the canvas' boundaries or false otherwise
+
+***
+
 **Momo.isMouseButtonUp()**
 
 ```js
