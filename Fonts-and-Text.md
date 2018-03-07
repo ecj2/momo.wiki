@@ -26,13 +26,13 @@ It is best to use TTF/OTF or WOFF file formats, as those are the best supported 
 **Momo.loadFontFace()**
 
 ```js
-Momo.loadFontFace(font_name, style = "normal")
+Momo.loadFontFace(font_family_name, style = "normal")
 ```
 
 Loads a font that has already been defined in CSS via a @font-face rule, or one that is already known to the browser (such as Web safe fonts).
 
 _Parameters_
-* file_name &ndash; Name of the font file to be loaded
+* font_family_name &ndash; Name of the font file to be loaded
 * style &ndash; Optional string specifying style of the font*
 
 _Return Value_
