@@ -251,3 +251,16 @@ _Parameters_
 
 _Return Value_
 * Returns a new bitmap containing the clipped regions of the source bitmap
+
+***
+
+***Momo.getBackBuffer()***
+
+```js
+Momo.getBackBuffer()
+```
+
+Gets the content of the main canvas and returns it as a bitmap.
+
+_Return Value_
+* Returns a bitmap object literal
