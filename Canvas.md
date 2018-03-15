@@ -224,3 +224,64 @@ _Return Value_
 * Returns the bitmap's 2D context
 
 See also: [Momo.loadBitmap()](https://github.com/ecj2/momo/wiki/Bitmaps).
+
+***
+
+**Momo.scaleCanvas()**
+
+```js
+Momo.scaleCanvas(scale_width, scale_height)
+```
+
+Applies a scale transformation to the target canvas.
+
+_Parameters_
+* scale_width &ndash; Horizontal scale factor
+* scale_height &ndash; Vertical scale factor
+
+***
+
+**Momo.rotateCanvas()**
+
+```js
+Momo.rotateCanvas(angle)
+```
+
+Applies a rotation transformation to the target canvas.
+
+_Parameters_
+* angle &ndash; Angle by which to rotate
+
+***
+
+**Momo.translateCanvas()**
+
+```js
+Momo.translateCanvas(x, y)
+```
+
+Applies a translation transformation to the target canvas.
+
+_Parameters_
+* x &ndash; How much to offset on the X axis
+* y &ndash; How much to offset on the Y axis
+
+***
+
+**Momo.saveCanvasState()**
+
+```js
+Momo.saveCanvasState()
+```
+
+Saves the state of the target canvas.
+
+***
+
+**Momo.restoreCanvasState()**
+
+```js
+Momo.restoreCanvasState()
+```
+
+Restores the state of the target canvas.
