@@ -56,21 +56,6 @@ _Return Value_
 
 ***
 
-**Momo.resourcesLoaded()**
-
-```js
-Momo.resourcesLoaded(procedure)
-```
-
-Executes a procedure after all resources have loaded.
-
-_Parameters_
-* procedure &ndash; The procedure to call
-
-The procedure should be a function.
-
-***
-
 **Momo.createLoop()**
 
 ```js
@@ -81,8 +66,6 @@ Creates a game loop to execute the procedure.
 
 _Parameters_
 * procedure &ndash; The procedure of the game loop
-
-The procedure should be a function. This method should be called within the procedure of Momo.resourcesLoaded().
 
 ***
 
