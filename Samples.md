@@ -18,7 +18,7 @@ _Return Value_
 
 _Note_
 
-This method must be called with the `await` keyword within an `async` function in order to get the value of the returned `promise` object. The `promise` returns true if the sample is loaded successfully; it returns false if the file format is not supported, or if the file can not be loaded. MP3 is the recommended format.
+This method must be called with the `await` keyword within an `async` function in order to get the value of the returned `promise` object. The `promise` returns an object literal containing sample data if the sample is loaded successfully; it returns false if the file format is not supported, or if the file can not be loaded. MP3 is the recommended format.
 
 ***
 
