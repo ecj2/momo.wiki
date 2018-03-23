@@ -15,7 +15,11 @@ _Parameters_
 * style &ndash; Optional string specifying style of the font*
 
 _Return Value_
-* Returns a loaded font
+* Returns a promise object
+
+_Note_
+
+This method must be called with the `await` keyword within an `async` function in order to get the value of the returned `promise` object. The `promise` returns an object literal containing font data if the font file is loaded successfully, or false if not.
 
 It is best to use TTF/OTF or WOFF file formats, as those are the best supported formats among modern Web browsers.
 
