@@ -81,3 +81,18 @@ _Parameters_
 * function_name &ndash; Name of the function to call
 
 This should be used to call the function where Momo is initialized.
+
+***
+
+**Momo.setBlendMode()**
+
+```js
+Momo.setBlendMode(mode)
+```
+
+Sets the blend mode on the target canvas.
+
+_Parameters_
+* mode &ndash; The blend mode to set on the target canvas
+
+The following blend modes are available: `source-over`, `source-in`, `source-out`, `source-atop`, `destination-over`, `destination-in`, `destination-out`, `destination-atop`, `lighter`, `copy`, `xor`, `multiply`, `screen`, `overlay`, `darken`, `lighten`, `color-dodge`, `color-burn`, `hard-light`, `soft-light`, `difference`, `exclusion`, `hue`, `saturation`, `color`, and `luminosity`.
