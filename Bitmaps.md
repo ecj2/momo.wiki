@@ -18,7 +18,7 @@ _Return Value_
 
 _Note_
 
-This method must be called with the `await` keyword within an `async` function in order to get the value of the returned `promise` object. The `promise` returns true if the bitmap file is loaded successfully, or false if not.
+This method must be called with the `await` keyword within an `async` function in order to get the value of the returned `promise` object. The `promise` returns an object literal containing bitmap data if the bitmap file is loaded successfully, or false if not.
 
 ***
 
