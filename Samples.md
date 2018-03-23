@@ -14,9 +14,11 @@ _Parameters_
 * file_name &ndash; Name of the sample file to be loaded
 
 _Return Value_
-* Returns a loaded sample object if successful, or false otherwise
+* Returns a promise object
 
-If the Web browser can not play the audio format, this method will return false. MP3 is the recommended format.
+_Note_
+
+This method must be called with the `await` keyword within an `async` function in order to get the value of the returned promise object. The promise returns true if the sample is loaded successfully; it returns false if the file format is not supported, or if the file can not be loaded. MP3 is the recommended format.
 
 ***
 
