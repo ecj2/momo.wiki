@@ -14,11 +14,11 @@ _Parameters_
 * file_name &ndash; Name of the sample file to be loaded
 
 _Return Value_
-* Returns a promise object
+* Returns a `promise` object
 
 _Note_
 
-This method must be called with the `await` keyword within an `async` function in order to get the value of the returned promise object. The promise returns true if the sample is loaded successfully; it returns false if the file format is not supported, or if the file can not be loaded. MP3 is the recommended format.
+This method must be called with the `await` keyword within an `async` function in order to get the value of the returned `promise` object. The `promise` returns true if the sample is loaded successfully; it returns false if the file format is not supported, or if the file can not be loaded. MP3 is the recommended format.
 
 ***
 
