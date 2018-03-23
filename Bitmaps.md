@@ -14,7 +14,11 @@ _Parameters_
 * file_name &ndash; Name of the bitmap to be loaded
 
 _Return Value_
-* Returns a loaded bitmap
+* Returns a `promise` object
+
+_Note_
+
+This method must be called with the `await` keyword within an `async` function in order to get the value of the returned `promise` object. The `promise` returns true if the bitmap file is loaded successfully, or false if not.
 
 ***
 
