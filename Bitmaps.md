@@ -79,13 +79,13 @@ Momo.drawScaledBitmap(
 
   origin_y,
 
-  x,
-
-  y,
-
   scale_width,
 
-  scale_height
+  scale_height,
+
+  x,
+
+  y
 )
 ```
 
@@ -94,8 +94,8 @@ Draws a scaled bitmap at the given coordinates using the specified bitmap.
 _Parameters_
 * bitmap &ndash; Bitmap to be used for drawing
 * origin_x, origin_y &ndash; Origin from which to scale (relative to the bitmap's dimensions)
-* x, y &ndash; Coordinates of where the bitmap will be drawn
 * scale_width, scale_height &ndash; Number of times the bitmap will be scaled horizontally or vertically
+* x, y &ndash; Coordinates of where the bitmap will be drawn
 
 ***
 
