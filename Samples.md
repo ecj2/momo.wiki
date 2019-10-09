@@ -33,11 +33,11 @@ Plays a sample at a given volume, speed, and play mode.
 _Parameters_
 * sample &ndash; Sample which will be played
 * volume &ndash; Number representing volume which ranges from 0.0 to 1.0
-* speed &ndash; Number representing speed of playback which ranges from -1.0 to 2.0
+* speed &ndash; Number representing speed of playback which ranges from 0.0 to 2.0
 * loop &ndash; Boolean which represents whether the sample should loop after finishing being played
 * identifier &ndash; A unique ID referencing the sample instance
 
-A speed of -1.0 is backwards at normal speed; 1.0 is forwards at normal speed; and 2.0 is twice normal speed forwards. A volume of 0.0 is completely mute, and a volume of 1.0 is at 100%.
+A speed of 1.0 is normal speed, 2.0 is twice normal speed, and anything less than 1.0 is a slower speed. A volume of 0.0 is completely mute, and a volume of 1.0 is at 100%.
 
 ***
 
