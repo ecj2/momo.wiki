@@ -123,3 +123,19 @@ _Parameters_
 
 _Return Value_
 * Returns true if the sample is playing or false otherwise
+
+***
+
+**Momo.getSampleProperties()**
+
+```js
+Momo.getSampleProperties(identifier)
+```
+
+Returns an array of properties related to the given identifier.
+
+_Parameters_
+* identifier &ndash; The unique ID referencing the sample instance in question
+
+_Return Value_
+* Returns an array for `loop`, `speed`, and `volume`, or `undefined` if the identifier does not exist
